@@ -8,6 +8,7 @@ export function OrderDetail({ order }: { order: Order }) {
         {order.lines.map((l) => (
           <li key={l.sku}>
             {l.name} × {l.quantity}
+            {l.allowSubstitution ? ' (substitute if out of stock)' : ' (no substitutes)'}
           </li>
         ))}
       </ul>
