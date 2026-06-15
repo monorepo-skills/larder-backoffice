@@ -10,8 +10,8 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "@larder/api-client": "^1.1.0",
-    "@larder/pricing-wasm": "^0.2.0",
+    "@larder/api-client": "^2.0.0",
+    "@larder/pricing-wasm": "^0.3.0",
     "@larder/ui": "^1.2.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

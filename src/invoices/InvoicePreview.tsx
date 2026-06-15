@@ -15,7 +15,7 @@ export function InvoicePreview() {
     <ul>
       {orders.map((o) => {
         const quote = quoteBasket(
-          o.lines.map((l) => ({ sku: l.sku, unitPriceMinor: l.unitPriceMinor, quantity: l.quantity })),
+          o.lines.map((l) => ({ productId: l.productId, unitPriceMinor: l.unitPriceMinor, quantity: l.quantity })),
           o.promoCodes,
         );
         return <li key={o.orderId}>{o.orderId}: {(quote.totalMinor / 100).toFixed(2)}</li>;

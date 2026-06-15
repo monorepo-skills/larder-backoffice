@@ -6,7 +6,7 @@ export function OrderDetail({ order }: { order: Order }) {
       <h2>Order {order.orderId}</h2>
       <ul>
         {order.lines.map((l) => (
-          <li key={l.sku}>
+          <li key={l.productId}>
             {l.name} × {l.quantity}
             {l.allowSubstitution ? ' (substitute if out of stock)' : ' (no substitutes)'}
           </li>
