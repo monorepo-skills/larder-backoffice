@@ -22,7 +22,7 @@ export function OrderTable() {
             <tr key={o.orderId} onClick={() => setSelected(o)}>
               <td>{o.orderId}</td>
               <td>{o.customerName}</td>
-              <td>{o.status}</td>
+              <td>{o.fulfilmentStatus}</td>
               <td>{(o.totalMinor / 100).toFixed(2)}</td>
             </tr>
           ))}
