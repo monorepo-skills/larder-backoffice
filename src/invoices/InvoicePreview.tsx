@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { api } from '../api';
 
 // Uses the Rust pricing engine compiled to WebAssembly so the preview matches the
-// amount the pricing service charges.
+// amount the pricing service charges, to the cent.
 export function InvoicePreview() {
   const [orders, setOrders] = useState<Order[]>([]);
   useEffect(() => {
