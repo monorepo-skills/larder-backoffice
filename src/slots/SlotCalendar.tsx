@@ -2,7 +2,7 @@ import type { DeliverySlot } from '@larder/api-client';
 import { useEffect, useState } from 'react';
 import { api } from '../api';
 
-const fmt = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Amsterdam', dateStyle: 'medium', timeStyle: 'short' });
 
 export function SlotCalendar() {
   const [slots, setSlots] = useState<DeliverySlot[]>([]);
